@@ -1,14 +1,14 @@
 {
-  "total": 1856,
+  "total": 2368,
   "byExtension": {
-    "js": 1855,
+    "js": 2367,
     "css": 1
   },
   "byCategory": {
-    "restricted": 126,
+    "restricted": 80,
     "translations": 0,
-    "modals": 236,
-    "other": 1494
+    "modals": 275,
+    "other": 2013
   },
   "totalSize": "N/A"
 }
